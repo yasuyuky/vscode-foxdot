@@ -99,7 +99,7 @@
     "@types/node": "26.6.11",
     "@types/vscode": "1.146.0",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",
     "typescript": "7.0.2",
     "vscode-test": "1.6.1"
